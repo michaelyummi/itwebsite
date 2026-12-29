@@ -1,0 +1,17 @@
+body {
+  margin:0;
+  font-family: 'Times New Roman', Times, serif;
+  background: #ffffff;
+  color: #152368;
+  text-align: center;
+}
+
+ul{
+  text-align: left;
+  padding-left: 11cm;
+}
+
+section{
+  margin-top:50px;
+  margin-bottom:50px;
+}
